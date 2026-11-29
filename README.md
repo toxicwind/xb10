@@ -30,7 +30,11 @@ ch 41/50/51/52 OFDMA 36/105/200/297 MHz, 38.2–43.0 dBmV.
 Codewords (downstream): uncorrectable 0 on every SC-QAM; ch 193 OFDM carries
 11008–11025 uncorrectable out of ~747.9M (~1.5e-5) against ~642M correctable.
 Three samples 90 s apart: 11008 → 11025 (+17) → 11025 (+0). Bursty, not monotonic:
-the OFDM channel takes uncorrectable bursts and then goes quiet.
+the signature of intermittent impulse noise or a narrow in-band interferer, not a
+continuous degradation. 1.5e-5 uncorrectable-to-correctable sits in the
+normal-to-degraded band depending on modulation order; the pathological G34 pattern
+(billions correctable, ~0 unerrored, 0 uncorrectable) is a counter/firmware artifact and
+does not apply here.
 
 ## Ports
 
