@@ -1,0 +1,46 @@
+# XB10 (CGM601TCOM) DOCSIS state — scraped 2026-11-29T03:03:31-07:00 from /network_setup.jst (authenticated)
+
+			 Downstream 
+			 Channel Bonding Value 
+			 Channel ID 
+			 20 17 18 19 21 22 23 24 193 194 
+			 Lock Status 
+			 Locked Locked Locked Locked Locked Locked Locked Locked Locked Locked 
+			 Frequency 
+			 975 MHz 957 MHz 963 MHz 969 MHz 981 MHz 987 MHz 993 MHz 999 MHz 774000000 1086000000 
+			 SNR 
+			 46.6 dB 46.3 dB 46.6 dB 46.6 dB 46.7 dB 46.7 dB 46.7 dB 46.2 dB 45.3 dB 48.1 dB 
+			 Power Level 
+			 2.8 dBmV 3.2 dBmV 2.9 dBmV 3.0 dBmV 2.9 dBmV 3.0 dBmV 2.8 dBmV 2.9 dBmV -2.5 dBmV 4.0 dBmV 
+			 Modulation 
+			 256 QAM 256 QAM 256 QAM 256 QAM 256 QAM 256 QAM 256 QAM 256 QAM OFDM OFDM 
+ *Channel ID 20 is the Primary channel 
+			 Upstream 
+			 Channel Bonding Value 
+			 Channel ID 
+			 1 2 3 4 41 50 51 52 
+			 Lock Status 
+			 Locked Locked Locked Locked Locked Locked Locked Locked 
+			 Frequency 
+			 16 MHz 22 MHz 29 MHz 35 MHz 36 MHz 105 MHz 200 MHz 297 MHz 
+			 Symbol Rate 
+			 5120 5120 5120 5120 0 0 0 0 
+			 Power Level 
+			 44.5 dBmV 44.5 dBmV 44.5 dBmV 44.5 dBmV 38.5 dBmV 38.2 dBmV 39.5 dBmV 43.0 dBmV 
+			 Modulation 
+			 QAM QAM QAM QAM OFDMA OFDMA OFDMA OFDMA 
+			 Channel Type 
+			 ATDMA ATDMA ATDMA ATDMA TDMA TDMA TDMA TDMA 
+			 CM Error Codewords 
+	 Channel ID 
+	 20 17 18 19 21 22 23 24 193 194 
+			 Unerrored Codewords 
+			 196112740 552354949 552358051 552364672 552366812 552375457 552371169 552367970 747382663 196112740 
+			 Correctable Codewords 
+			 847039 0 0 0 0 0 0 0 641882270 847039 
+			 Uncorrectable Codewords 
+			 0 0 0 0 0 0 0 0 11003 0 
+ Device Stats 
+ Device Status: 
+ Connected 
+ WAN Port 
