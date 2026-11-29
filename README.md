@@ -27,8 +27,10 @@ ch 193 OFDM 774 MHz, SNR 45.7 dB, −2.5 dBmV; ch 194 OFDM 1086 MHz, SNR 48.3 dB
 Upstream: ch 1–4 ATDMA 16/22/29/35 MHz, 5120 sym/s, 44.5 dBmV;
 ch 41/50/51/52 OFDMA 36/105/200/297 MHz, 38.2–43.0 dBmV.
 
-Codewords (downstream): uncorrectable 0 on every SC-QAM; ch 193 OFDM carries 11003
-uncorrectable out of 747,382,663 (~1.5e-5) and 641,882,270 correctable.
+Codewords (downstream): uncorrectable 0 on every SC-QAM; ch 193 OFDM carries
+11008–11025 uncorrectable out of ~747.9M (~1.5e-5) against ~642M correctable.
+Three samples 90 s apart: 11008 → 11025 (+17) → 11025 (+0). Bursty, not monotonic:
+the OFDM channel takes uncorrectable bursts and then goes quiet.
 
 ## Ports
 
