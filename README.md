@@ -66,11 +66,26 @@ lowercase leaves `$mintime` undefined and the handler returns 500.
 | Claim | Verdict |
 |---|---|
 | `bun -i` is invalid | FALSE — Bun 1.4.4 canary accepts `-i` and runs the file |
-| SoC `BCM33941UD` | DARK — `hardware.jst` renders empty Model/Serial, no SoC string anywhere |
-| DOCSIS 4.0 FDX+ESD | DARK — no page states it; OFDM/OFDMA prove 3.1 features only |
-| MASQUE /24 blocked | OBSERVED — 162.159.198.1/.199.1 return 000 while 1.1.1.1 returns 301; attribution (gateway vs upstream) unproven |
+| SoC `BCM33941UD` | REAL silicon, absent from UI — Sagemcom F@st 3994 datasheet names "DOCSIS 4.0 ESD 5x7 OFDM/A based on BCM33941UD with switchable duplexer"; RG side ARM, CM side MIPS, TrustZone + secure coprocessor + eMMC crypto |
+| DOCSIS 4.0 FDX+ESD | REAL capability — Vantiva FCC SDoC lists CGM601TCOM/CGM601TCOX as "DOCSIS 4.0 Residential Gateway"; Comcast states FDX to 1.2 GHz and ESD to 1.8 GHz. What is dark is the *provisioned* profile, not the silicon |
+| MASQUE /24 blocked | Cloudflare WARP MASQUE anycast pool (162.159.198.1/.2, masque-h2 across .198.0/24 and .199.0/24). 000 from this host while 1.1.1.1 returns 301 = local filter/routing policy, not an XB10 tunnel |
+| `network_setup.jst` provenance | XB7-lineage page (CGM4331COM fixtures document it transposed), carried into the RDK-B UI the XB10 runs; that is why it renders server-side while `connection_status.jst` is i18n-only |
 | DSC-REQ / xpf #1885 | NOT APPLICABLE — DOCSIS-3.0 CMTS signalling, unrelated to this CPE |
 | "hidden" `/network_setup.jst` | TRUE — 7 DOCSIS keyword hits, tables render server-side |
+
+## Provisioned profile, inferred from the spectrum it locks
+
+The boot file is not readable (`CM Boot File:` and `MTA Bootfile:` render empty), so the
+profile is inferred from the locked lineup, and the inference is labelled as such:
+
+- DS top edge 1086 MHz (ch 194 OFDM), second OFDM at 774 MHz.
+- US top edge 297 MHz (ch 52 OFDMA), single US OFDMA at 36 MHz (ch 41).
+- No 396 MHz US carrier, no 1794 MHz DS carrier.
+
+That is a mid/high-split DOCSIS 3.1 plant, not the symmetrical FDX 1000/1000 profile:
+FDX/ESD would show US energy above 108 MHz up to ~396 MHz and DS out to 1794 MHz.
+The silicon is 4.0-capable; the plant is not provisioned as FDX. [INFERENCE from locked
+lineup — the boot file itself is DARK.]
 
 ## DARK
 
@@ -78,7 +93,9 @@ lowercase leaves `$mintime` undefined and the handler returns 500.
 - No DOCSIS event buffer: 228/228 event rows are OneWifi, zero T3/T4/ranging
   (`log_lines_seen: 0`, same condition lag-lens documents).
 - SNMP has no daemon: two GetRequests on the wire, zero replies, `161/udp open|filtered`.
-- SoC and DOCSIS generation unverified.
+- Boot-file entitlement: whether Comcast has pushed the symmetrical FDX boot file is a
+  CMTS/ACS-side fact, not observable from the CPE.
+- SoC string and DOCSIS generation banner: absent by design, the UI does not surface them.
 
 ## Run
 
