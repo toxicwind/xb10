@@ -1,0 +1,21 @@
+== 02:52:41 3332B gw=50BB9F5A8B0C clients=6
+   54:EF:FE:09:E7:74  DankWifi                 stats=yes
+   40:2F:86:C9:A2:56  DankWifi                 stats=yes
+   38:64:07:F0:48:56  DankWifi                 stats=yes
+   BA:C9:DD:DB:95:65  DankWifi                 stats=yes
+   AC:F2:3C:07:48:13  DankWifi                 stats=yes
+   EE:68:E8:2B:C2:36  DankWifi                 stats=yes
+== 02:53:41 1970B gw=50BB9F5A8B0C clients=6
+   54:EF:FE:09:E7:74  DankWifi                 stats=yes
+   40:2F:86:C9:A2:56  DankWifi                 stats=yes
+   38:64:07:F0:48:56  DankWifi                 stats=yes
+   BA:C9:DD:DB:95:65  DankWifi                 stats=yes
+   AC:F2:3C:07:48:13  DankWifi                 stats=yes
+   EE:68:E8:2B:C2:36  DankWifi                 stats=yes
+== 02:54:41 2761B gw=50BB9F5A8B0C clients=6
+   54:EF:FE:09:E7:74  DankWifi                 stats=yes
+   40:2F:86:C9:A2:56  DankWifi                 stats=yes
+   38:64:07:F0:48:56  DankWifi                 stats=yes
+   BA:C9:DD:DB:95:65  DankWifi                 stats=yes
+   AC:F2:3C:07:48:13  DankWifi                 stats=yes
+   EE:68:E8:2B:C2:36  DankWifi                 stats=yes
